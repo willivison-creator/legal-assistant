@@ -8,7 +8,7 @@ description: >-
 
 # Westlaw Research & Legal Memorandum Workflow
 
-See [`references/drive-registry.md`](../../references/drive-registry.md) for verified Drive IDs and Master Index schemas, and [`references/repository-roadmap.md`](../../references/repository-roadmap.md) to cross-check existing memos in `Research Bank`, precedent briefs in `Brief Bank`, and guides in `AI Knowledge Base`.
+See [`references/drive-registry.md`](../../references/drive-registry.md) for verified Drive IDs, and run `~/.gemini/config/plugins/legal-assistant/scripts/lookup_bank_resources.py --issue "<topic>"` (plus [`references/issue-catalog.md`](../../references/issue-catalog.md)) to cross-check existing memos in `Research Bank`, precedent briefs/orders in `Brief Bank`, and exact treatise page ranges in `AI Knowledge Base`.
 
 ## 1. Multi-Source Intake & Scratchpad Preservation
 

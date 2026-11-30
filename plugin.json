@@ -1,9 +1,9 @@
 {
   "name": "legal-assistant",
   "displayName": "Legal Assistant",
-  "version": "3.3.0",
+  "version": "3.4.0",
   "logo": "assets/logo.png",
-  "description": "Mississippi AG civil litigation defense: MSJ & Reply engine, general brief/opposition/Answer writer, tiered legal writing editor, Westlaw research memos, deposition summaries/outlines & deterministic Q&A extraction, discovery & Rule 37 disputes, counsel/chambers correspondence, settlement agreements, trial prep, and CourtListener/RECAP MCP.",
+  "description": "Mississippi AG civil litigation defense: 287-file Issue-Routing Catalog & CLI lookup, MSJ & Reply engine, general brief/opposition/Answer writer, tiered legal writing editor, Westlaw memos, deposition summaries/outlines & Q&A extraction, discovery & Rule 37 disputes, counsel/chambers correspondence, settlements, trial prep, and CourtListener MCP.",
   "suggestedPrompts": [
     "Process my Westlaw Research Scratchpad into a Bluebook legal memo in the Research Bank",
     "Draft a Rule 12(b)(6) Motion to Dismiss brief or Answer using Brief Bank precedents and Standard Forms",

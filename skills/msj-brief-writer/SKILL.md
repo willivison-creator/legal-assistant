@@ -12,7 +12,7 @@ description: >-
 
 ## 1. Tiered Knowledge Hierarchy & Local Rules
 
-Consult [`references/repository-roadmap.md`](../../references/repository-roadmap.md) strictly in this order of precedence:
+Consult [`references/issue-catalog.md`](../../references/issue-catalog.md), run `~/.gemini/config/plugins/legal-assistant/scripts/lookup_bank_resources.py --issue "<claim/defense>" --type "MSJ"` (and `--kb-pages "<topic>"`), and follow [`references/repository-roadmap.md`](../../references/repository-roadmap.md) strictly in this order of precedence:
 1. **Tier 1 (Supreme)**: Case-specific orders, `2024 Local Civil Rules MSSD MSND.pdf` (`1iRdZaqGtBmybYnm4sOQupENQiEC6Dhwf`), and active case strategy memos.
 2. **Tier 2 (Governing)**: `AI Knowledge Base` substantive guides (`Employment Pretrial Litigation.pdf`, `Title VII Memorandum of Law.pdf`, `Section 1983/1981 Immunity.pdf`), plus precedent AG MSJ/Reply briefs and winning orders in `Brief Bank` and memos in `Research Bank`.
 3. **Tier 3 (Baseline)**: `Drafting an Employer MSJ Brief in Employment Discrimination Cases Checklists.pdf` (`1fOt6_6eQdbXkiHup1YhlREmey9qcHg2q`), `MSJ Structure Practical Guidance.pdf` (`1OJtmdKDtM89V2SHa2Szl7Equ30jdyxcV`), *McDonnell Douglas*, FRCP 56.

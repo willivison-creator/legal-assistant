@@ -9,7 +9,7 @@ description: >-
 
 # Case Analysis, Discovery, Rule 37, Damages & Correspondence Workflow
 
-Consult [`references/repository-roadmap.md`](../../references/repository-roadmap.md) first to pull relevant guides and precedent files across `Gemini_LegalAssistant`. For local `.docx`/`.pdf` files, run `~/.gemini/config/plugins/legal-assistant/scripts/prep_legal_file.sh "<file>" "<scratch/out.txt>"`.
+Run `~/.gemini/config/plugins/legal-assistant/scripts/lookup_bank_resources.py --issue "<topic>"` and consult [`references/issue-catalog.md`](../../references/issue-catalog.md) + [`references/repository-roadmap.md`](../../references/repository-roadmap.md) first to pull relevant guides, discovery sets, and precedent files across `Gemini_LegalAssistant`. For local `.docx`/`.pdf` files, run `~/.gemini/config/plugins/legal-assistant/scripts/prep_legal_file.sh "<file>" "<scratch/out.txt>"`.
 
 > **Multi-Batch Ingestion Hold**: When the user uploads case files across multiple turns, reply with a concise 3-line receipt acknowledgment listing readable/unreadable files — **never** generate repeated full `MEMORANDUM` drafts until the user signals all files are uploaded.
 

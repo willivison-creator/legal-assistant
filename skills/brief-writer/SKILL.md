@@ -13,7 +13,7 @@ Use `/msj-brief-writer` specifically for Motions for Summary Judgment and MSJ Re
 
 ## 1. Repository & Precedent Lookup First
 
-Consult [`references/repository-roadmap.md`](../../references/repository-roadmap.md) and search `Gemini_LegalAssistant` before outlining or drafting:
+Run `~/.gemini/config/plugins/legal-assistant/scripts/lookup_bank_resources.py --issue "<claim/defense>" --type "<motion>"` and consult [`references/issue-catalog.md`](../../references/issue-catalog.md) and [`references/repository-roadmap.md`](../../references/repository-roadmap.md) before outlining or drafting:
 * **`Brief Bank` (`Federal Court`, `State Court`, `Orders`)**: Pull matching AG briefs and winning court orders on the same motion/defense.
 * **`Standard Forms Bank > Pleadings and Filings`**: Pull federal motion, response, Answer, and affirmative-defense templates.
 * **`Research Bank` & `AI Knowledge Base`**: Pull on-point memos, `2024 Local Civil Rules MSSD MSND.pdf` (`1iRdZaqGtBmybYnm4sOQupENQiEC6Dhwf`), and `Elements of Legal Writing.pdf` (`14784-Cns1CJ5df0yQJCuAeV8CqTprnV0`).

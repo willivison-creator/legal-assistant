@@ -9,7 +9,7 @@ description: >-
 
 # Federal Jury Trial Preparation Workflow
 
-Built on federal trial protocols (*Rutter Group Trial Preparation Treatise*, ¶¶ 1:297–1:331, S.D./N.D. Miss. courtroom practice) and [`references/repository-roadmap.md`](../../references/repository-roadmap.md) (`Fifth Circuit Model Jury Instructions Excerpts.pdf`, `2024 Local Civil Rules MSSD MSND.pdf`, `Brief Bank` MILs, and `Research Bank` Hearsay Defense Guide).
+Built on federal trial protocols (*Rutter Group Trial Preparation Treatise*, ¶¶ 1:297–1:331, S.D./N.D. Miss. courtroom practice), [`references/issue-catalog.md`](../../references/issue-catalog.md) (`lookup_bank_resources.py --issue "Jury Instructions"`), and [`references/repository-roadmap.md`](../../references/repository-roadmap.md) (`Fifth Circuit Model Jury Instructions Excerpts.pdf`, `2024 Local Civil Rules MSSD MSND.pdf`, `Research Bank > Trial Prep` (`1s7LNZy3BI94Y8lynkADsJ4WaSGHMLkxw`), `Brief Bank` MILs, and `Research Bank` Hearsay Defense Guide).
 
 ## 1. Trial Record & Raw-Source Verification Gate (Pre-Drafting)
 

@@ -27,7 +27,7 @@ Format all active bank files as: `[Category] [Type] [Topics] Title - Case Name.e
 ## 2. Audit, Deduplication & Index Sync Procedure
 
 1. **Exhaustive Cloud-Only Scan & Count Reconciliation**:
-   * Always run audits directly against Google Drive APIs (`gdrive readonly ls <FOLDER_ID> --json` and `gdrive readonly count <FOLDER_ID>`) — **never** skip or abort a Drive audit because a local Mac filesystem is offline.
+   * Always run audits directly against Google Drive APIs (`gdrive readonly ls <FOLDER_ID> --max 0 --json` and `gdrive readonly count <FOLDER_ID>`) — **never** omit `--max 0` (which truncates folders >25–50 files) and **never** skip or abort a Drive audit because a local Mac filesystem is offline.
    * Verify **full pagination (`nextPageToken` exhausted)** and reconcile scanned item counts against `gdrive readonly count` per folder so zero files are silently truncated.
    * Skip the `AG CIVIL_ONGOING CASES` shortcut target (`12VxKNpz6dxKcnqTSASEjR5AmCqFudHaL`) unless explicitly auditing active cases, and never confuse intentional Google Drive shortcuts (`application/vnd.google-apps.shortcut`) with duplicate copies.
 2. **Audit-First Guardrail**:
@@ -38,7 +38,7 @@ Format all active bank files as: `[Category] [Type] [Topics] Title - Case Name.e
 4. **Master Index Freshness, Hygiene & Dual Synchronization**:
    * Check the latest `Last Updated` date in Master Index Sheet (`1zlm6cHw6QAx_XqIrjV3GsRjDJFN_ru48Fv1zAJHtdCo`) and flag staleness if >14 days behind active Drive additions; verify target files exist before logging.
    * **Google Doc** (`1A4UrpZtCQWkEQsbSvNE41lV9M9l0wUz8bZv7WsnBcQM`): Maintain clean bank sections with valid Drive hyperlinks — **strip any top-banner AI meta-commentary or conversational status notes**.
-   * **Google Sheet** (`1zlm6cHw6QAx_XqIrjV3GsRjDJFN_ru48Fv1zAJHtdCo`, tab `Sheet1`): Append rows via `gsheets mutate append` matching all 8 columns (`Subfolder | Document Title | Document Type | Keywords / Legal Theories | Case Name | Summary | Drive Link | Last Updated`), escaping literal commas with `\,`, with zero AI meta-commentary.
+   * **Google Sheet** (`1zlm6cHw6QAx_XqIrjV3GsRjDJFN_ru48Fv1zAJHtdCo`, tabs `Sheet1` and `Issue Routing`): Append new bank rows to `Sheet1` via `gsheets mutate append` matching all 8 columns (`Subfolder | Document Title | Document Type | Keywords / Legal Theories | Case Name | Summary | Drive Link | Last Updated`), escaping literal commas with `\,`, with rich content-derived summaries (never boilerplate `"filed in X"`), and keep `references/bank-catalog.json` + `references/issue-catalog.md` synchronized when reference bank items are added or archived.
 5. **Plugin Mirror Sync**:
    * Whenever `~/.gemini/config/plugins/legal-assistant/` is modified, run `~/.gemini/config/plugins/legal-assistant/scripts/sync_plugin_to_drive.sh` to keep `Gemini_LegalAssistant/Antigravity Plugin - legal-assistant/` (`1TZbfzLpGuYlFgcjg2s3On06Y-hUMFGvF`) synchronized on Drive.
 6. **Delivery**:

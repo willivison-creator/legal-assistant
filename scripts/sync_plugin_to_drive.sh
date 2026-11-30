@@ -35,7 +35,7 @@ ls_cache = {}
 def list_folder(folder_id, force=False):
     if not force and folder_id in ls_cache:
         return ls_cache[folder_id]
-    out = run_gdrive(["readonly", "ls", folder_id, "--json"])
+    out = run_gdrive(["readonly", "ls", folder_id, "--max", "0", "--json"])
     items = json.loads(out)
     items = items if isinstance(items, list) else items.get("files", [])
     ls_cache[folder_id] = items
