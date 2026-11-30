@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "courtlistener": {
+      "command": "/usr/bin/python3",
+      "args": [
+        "/Users/willivison/.gemini/config/plugins/legal-assistant/mcp/courtlistener_mcp.py"
+      ]
+    }
+  }
+}
