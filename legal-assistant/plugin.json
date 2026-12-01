@@ -1,0 +1,12 @@
+{
+  "name": "legal-assistant",
+  "displayName": "Legal Assistant",
+  "version": "3.6.0",
+  "logo": "assets/logo.png",
+  "description": "Mississippi AG civil litigation defense: 328-file Issue-Routing Catalog & CLI lookup, Option A short-bracket naming, dual-location case filing, Complaint-to-Defense Playbook, MSJ & Reply engine, general brief/opposition/Answer writer, tiered legal editor, Westlaw memos, depositions, discovery & Rule 37, correspondence, settlements, trial prep, and CourtListener MCP.",
+  "suggestedPrompts": [
+    "Process my Westlaw Research Scratchpad into a Bluebook legal memo in the Research Bank",
+    "Draft a Rule 12(b)(6) Motion to Dismiss brief or Answer using Brief Bank precedents and Standard Forms",
+    "Verify all case citations in my draft brief using CourtListener and run a line-by-line legal edit"
+  ]
+}
